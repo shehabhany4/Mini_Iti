@@ -957,7 +957,7 @@ a {
 @media (min-width: 411px) and (max-width: 1024px) {
   .ten{
     margin-top: 0;
-    height: 170vh;
+    height: 195vh;
   }
   .news{
     flex-direction: column;
